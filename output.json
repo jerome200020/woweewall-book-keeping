@@ -1,0 +1,255 @@
+{
+    "merchant_name": "AFLIQ BISTRO",
+    "merchant_address": "1, JALAN SM10, TAMAN SRI MANJA, 46000, PETALING JAYA, SELANGOR.",
+    "transaction_date": "2025-09-13",
+    "transaction_time": "01:20:59",
+    "total_amount": 170.9,
+    "line_items": [
+        {
+            "item_name": "ROTI TELUR",
+            "item_quantity": 1,
+            "item_price": 2.8,
+            "item_total": 2.8
+        },
+        {
+            "item_name": "EXTRA JOSS MANGA",
+            "item_quantity": 1,
+            "item_price": 3.0,
+            "item_total": 3.0
+        },
+        {
+            "item_name": "LIMAU PANAS",
+            "item_quantity": 1,
+            "item_price": 1.5,
+            "item_total": 1.5
+        },
+        {
+            "item_name": "LEMON JUICE",
+            "item_quantity": 1,
+            "item_price": 4.0,
+            "item_total": 4.0
+        },
+        {
+            "item_name": "MILO AIS",
+            "item_quantity": 1,
+            "item_price": 3.5,
+            "item_total": 3.5
+        },
+        {
+            "item_name": "BIHUN GORENG BIASA",
+            "item_quantity": 1,
+            "item_price": 6.5,
+            "item_total": 6.5
+        },
+        {
+            "item_name": "ROTI CANAI",
+            "item_quantity": 1,
+            "item_price": 1.5,
+            "item_total": 1.5
+        },
+        {
+            "item_name": "LIMAU PANAS",
+            "item_quantity": 1,
+            "item_price": 1.5,
+            "item_total": 1.5
+        },
+        {
+            "item_name": "TEH O LIMAU AIS",
+            "item_quantity": 1,
+            "item_price": 2.5,
+            "item_total": 2.5
+        },
+        {
+            "item_name": "TEH C",
+            "item_quantity": 1,
+            "item_price": 2.0,
+            "item_total": 2.0
+        },
+        {
+            "item_name": "IKAN SIAKAP 3 RASA",
+            "item_quantity": 1,
+            "item_price": 29.9,
+            "item_total": 29.9
+        },
+        {
+            "item_name": "NASI PUTIH.",
+            "item_quantity": 1,
+            "item_price": 2.0,
+            "item_total": 2.0
+        },
+        {
+            "item_name": "NASI PUTIH.",
+            "item_quantity": 1,
+            "item_price": 2.0,
+            "item_total": 2.0
+        },
+        {
+            "item_name": "TELUR DADAR KOSONG",
+            "item_quantity": 1,
+            "item_price": 2.0,
+            "item_total": 2.0
+        },
+        {
+            "item_name": "TELUR DADAR KOSONG",
+            "item_quantity": 1,
+            "item_price": 2.0,
+            "item_total": 2.0
+        },
+        {
+            "item_name": "ROTI PISANG",
+            "item_quantity": 1,
+            "item_price": 3.5,
+            "item_total": 3.5
+        },
+        {
+            "item_name": "LIMAU AIS",
+            "item_quantity": 1,
+            "item_price": 2.2,
+            "item_total": 2.2
+        },
+        {
+            "item_name": "MAGGI GORENG BIASA",
+            "item_quantity": 1,
+            "item_price": 5.5,
+            "item_total": 5.5
+        },
+        {
+            "item_name": "TELUR MATA.",
+            "item_quantity": 1,
+            "item_price": 1.5,
+            "item_total": 1.5
+        },
+        {
+            "item_name": "TEH O LIMAU AIS",
+            "item_quantity": 1,
+            "item_price": 2.5,
+            "item_total": 2.5
+        },
+        {
+            "item_name": "HORLICKS AIS",
+            "item_quantity": 1,
+            "item_price": 4.2,
+            "item_total": 4.2
+        },
+        {
+            "item_name": "BIHUN SUP",
+            "item_quantity": 1,
+            "item_price": 8.5,
+            "item_total": 8.5
+        },
+        {
+            "item_name": "TEH O LIMAU AIS",
+            "item_quantity": 1,
+            "item_price": 2.5,
+            "item_total": 2.5
+        },
+        {
+            "item_name": "APPLE JUICE",
+            "item_quantity": 1,
+            "item_price": 6.0,
+            "item_total": 6.0
+        },
+        {
+            "item_name": "TOSAI BIASA",
+            "item_quantity": 1,
+            "item_price": 2.5,
+            "item_total": 2.5
+        },
+        {
+            "item_name": "AYAM TANDOORI",
+            "item_quantity": 1,
+            "item_price": 9.5,
+            "item_total": 9.5
+        },
+        {
+            "item_name": "TEH",
+            "item_quantity": 1,
+            "item_price": 1.6,
+            "item_total": 1.6
+        },
+        {
+            "item_name": "LIMAU AIS",
+            "item_quantity": 1,
+            "item_price": 2.2,
+            "item_total": 2.2
+        },
+        {
+            "item_name": "EXTRA JOSS ANGUR",
+            "item_quantity": 1,
+            "item_price": 3.0,
+            "item_total": 3.0
+        },
+        {
+            "item_name": "BIHUN GORENG TOMYAM",
+            "item_quantity": 1,
+            "item_price": 8.0,
+            "item_total": 8.0
+        },
+        {
+            "item_name": "ADDON - SEAFOOD",
+            "item_quantity": 1,
+            "item_price": 2.0,
+            "item_total": 2.0
+        },
+        {
+            "item_name": "TELUR MATA KERBAU",
+            "item_quantity": 1,
+            "item_price": 1.5,
+            "item_total": 1.5
+        },
+        {
+            "item_name": "ROTI TELUR BAWANG",
+            "item_quantity": 1,
+            "item_price": 3.5,
+            "item_total": 3.5
+        },
+        {
+            "item_name": "MAGGI GORENG BIASA",
+            "item_quantity": 1,
+            "item_price": 5.5,
+            "item_total": 5.5
+        },
+        {
+            "item_name": "TELUR MATA.",
+            "item_quantity": 1,
+            "item_price": 1.5,
+            "item_total": 1.5
+        },
+        {
+            "item_name": "INDO MEE DOUBLE",
+            "item_quantity": 1,
+            "item_price": 8.5,
+            "item_total": 8.5
+        },
+        {
+            "item_name": "MAGGI GORENG DOUBLE",
+            "item_quantity": 1,
+            "item_price": 8.5,
+            "item_total": 8.5
+        },
+        {
+            "item_name": "ADDON - TELUR MATA",
+            "item_quantity": 1,
+            "item_price": 1.5,
+            "item_total": 1.5
+        },
+        {
+            "item_name": "TEH O LIMAU AIS",
+            "item_quantity": 1,
+            "item_price": 2.5,
+            "item_total": 2.5
+        },
+        {
+            "item_name": "TELUR BIASA 2 BIJI",
+            "item_quantity": 1,
+            "item_price": 3.0,
+            "item_total": 3.0
+        },
+        {
+            "item_name": "TELUR BIASA 2 BIJI",
+            "item_quantity": 1,
+            "item_price": 3.0,
+            "item_total": 3.0
+        }
+    ]
+}
